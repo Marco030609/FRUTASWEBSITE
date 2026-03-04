@@ -1,0 +1,278 @@
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <link href="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/69a78c31ec3c5ecb9d60cfa4/d66e3c528_logo.png" rel="icon" type="image/svg+xml"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <link href="https://fruit-scan-ai.base44.app/manifest.json" rel="manifest"/>
+  <title>
+   FrutIA
+  </title>
+  <script crossorigin="" src="js/index-CWgPixAm.js" type="module">
+  </script>
+  <link crossorigin="" href="css/index-DpBuhCsJ.css" rel="stylesheet"/>
+  <script type="module">
+   let lastPath = "";
+function getPageNameFromPath(path) {
+  const segments = path.split("/").filter(Boolean);
+  return segments[0] || null;
+}
+function trackPageView() {
+  const path = window.location.pathname;
+  if (path === lastPath) return;
+  lastPath = path;
+  const pageName = getPageNameFromPath(path) || "home";
+  const appId = "69a78c31ec3c5ecb9d60cfa4";
+  const serverUrl = "https://base44.app" || "";
+  if (!appId) return;
+  fetch(`${serverUrl}/app-logs/${appId}/log-user-in-app/${pageName}`, {
+    method: "POST",
+  }).catch(() => {});
+}
+const originalPushState = history.pushState.bind(history);
+history.pushState = function (...args) {
+  originalPushState(...args);
+  trackPageView();
+};
+const originalReplaceState = history.replaceState.bind(history);
+history.replaceState = function (...args) {
+  originalReplaceState(...args);
+  trackPageView();
+};
+window.addEventListener("popstate", trackPageView);
+trackPageView();
+  </script>
+  <meta content="FrutIA" property="og:title"/>
+  <meta content="Um aplicativo interativo que utiliza inteligência artificial para identificar e fornecer informações detalhadas sobre frutas, legumes e vegetais a partir de imagens da câmera ou de arquivos enviados." property="og:description"/>
+  <meta content="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/render/image/public/base44-prod/public/69a78c31ec3c5ecb9d60cfa4/d66e3c528_logo.png?width=1200&amp;height=630&amp;resize=contain" property="og:image"/>
+  <meta content="https://fruit-scan-ai.base44.app" property="og:url"/>
+  <meta content="website" property="og:type"/>
+  <meta content="FrutIA" property="og:site_name"/>
+  <meta content="summary_large_image" name="twitter:card"/>
+  <meta content="FrutIA" name="twitter:title"/>
+  <meta content="Um aplicativo interativo que utiliza inteligência artificial para identificar e fornecer informações detalhadas sobre frutas, legumes e vegetais a partir de imagens da câmera ou de arquivos enviados." name="twitter:description"/>
+  <meta content="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/render/image/public/base44-prod/public/69a78c31ec3c5ecb9d60cfa4/d66e3c528_logo.png?width=1200&amp;height=630&amp;resize=contain" name="twitter:image"/>
+  <meta content="https://fruit-scan-ai.base44.app" name="twitter:url"/>
+  <meta content="Um aplicativo interativo que utiliza inteligência artificial para identificar e fornecer informações detalhadas sobre frutas, legumes e vegetais a partir de imagens da câmera ou de arquivos enviados." name="description"/>
+  <meta content="yes" name="mobile-web-app-capable"/>
+  <meta content="black" name="apple-mobile-web-app-status-bar-style"/>
+  <meta content="FrutIA" name="apple-mobile-web-app-title"/>
+  <link href="https://fruit-scan-ai.base44.app" rel="canonical"/>
+  <script async="true" data-app-id="69a78c31ec3c5ecb9d60cfa4" data-platform-url="https://app.base44.com" src="js/badge.js">
+  </script>
+  <style>
+   @keyframes badge-spin {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      .badge-spinner {
+        animation: badge-spin 1s linear infinite;
+      }
+      @keyframes base44-fade-in {
+        from { opacity: 0; }
+        to { opacity: 1; }
+      }
+      @keyframes base44-scale-in {
+        from {
+          opacity: 0;
+          transform: scale(0.95);
+        }
+        to {
+          opacity: 1;
+          transform: scale(1);
+        }
+      }
+  </style>
+ </head>
+ <body>
+  <div id="root">
+   <div class="min-h-screen flex flex-col">
+    <header class="bg-white/80 backdrop-blur-md border-b border-gray-100 sticky top-0 z-50 shadow-sm">
+     <div class="max-w-5xl mx-auto px-4 h-16 flex items-center justify-between">
+      <a class="flex items-center gap-2" href="/Home">
+       <div class="p-1.5 bg-gradient-to-br from-green-500 to-emerald-600 rounded-xl">
+        <svg class="lucide lucide-apple w-5 h-5 text-white" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+         <path d="M12 20.94c1.5 0 2.75 1.06 4 1.06 3 0 6-8 6-12.22A4.91 4.91 0 0 0 17 5c-2.22 0-4 1.44-5 2-1-.56-2.78-2-5-2a4.9 4.9 0 0 0-5 4.78C2 14 5 22 8 22c1.25 0 2.5-1.06 4-1.06Z">
+         </path>
+         <path d="M10 2c1 .5 2 2 2 5">
+         </path>
+        </svg>
+       </div>
+       <span class="font-bold text-lg bg-gradient-to-r from-green-600 to-orange-500 bg-clip-text text-transparent">
+        FrutIA
+       </span>
+      </a>
+      <nav class="flex items-center gap-1">
+       <a class="flex items-center gap-1.5 px-4 py-2 rounded-xl text-sm font-medium transition-all bg-gradient-to-r from-green-500 to-emerald-600 text-white shadow-md shadow-green-500/30" href="/Home">
+        <svg class="lucide lucide-sparkles w-4 h-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+         <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z">
+         </path>
+         <path d="M20 3v4">
+         </path>
+         <path d="M22 5h-4">
+         </path>
+         <path d="M4 17v2">
+         </path>
+         <path d="M5 18H3">
+         </path>
+        </svg>
+        <span class="hidden sm:inline">
+         Reconhecer
+        </span>
+       </a>
+       <a class="flex items-center gap-1.5 px-4 py-2 rounded-xl text-sm font-medium transition-all text-gray-600 hover:bg-gray-100" href="/Pesagem">
+        <svg class="lucide lucide-weight w-4 h-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+         <circle cx="12" cy="5" r="3">
+         </circle>
+         <path d="M6.5 8a2 2 0 0 0-1.905 1.46L2.1 18.5A2 2 0 0 0 4 21h16a2 2 0 0 0 1.925-2.54L19.4 9.5A2 2 0 0 0 17.48 8Z">
+         </path>
+        </svg>
+        <span class="hidden sm:inline">
+         Pesagem
+        </span>
+       </a>
+       <a class="flex items-center gap-1.5 px-4 py-2 rounded-xl text-sm font-medium transition-all text-gray-600 hover:bg-gray-100" href="/Precos">
+        <svg class="lucide lucide-tag w-4 h-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+         <path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z">
+         </path>
+         <circle cx="7.5" cy="7.5" fill="currentColor" r=".5">
+         </circle>
+        </svg>
+        <span class="hidden sm:inline">
+         Preços
+        </span>
+       </a>
+      </nav>
+     </div>
+    </header>
+    <main class="flex-1">
+     <div class="min-h-screen bg-gradient-to-br from-green-50 via-white to-orange-50 overflow-hidden">
+      <div class="fixed inset-0 pointer-events-none overflow-hidden">
+       <div class="absolute top-20 left-10 w-32 h-32 bg-green-200 rounded-full blur-3xl opacity-40 animate-pulse">
+       </div>
+       <div class="absolute top-40 right-20 w-40 h-40 bg-orange-200 rounded-full blur-3xl opacity-40 animate-pulse" style="animation-delay: 1s;">
+       </div>
+       <div class="absolute bottom-40 left-1/4 w-36 h-36 bg-yellow-200 rounded-full blur-3xl opacity-40 animate-pulse" style="animation-delay: 2s;">
+       </div>
+       <div class="absolute bottom-20 right-1/3 w-28 h-28 bg-red-200 rounded-full blur-3xl opacity-30 animate-pulse" style="animation-delay: 0.5s;">
+       </div>
+      </div>
+      <div class="relative z-10 container mx-auto px-4 py-8 max-w-4xl">
+       <div class="text-center mb-12" style="opacity: 1; transform: none;">
+        <div class="inline-flex items-center gap-3 mb-4">
+         <div class="p-3 bg-gradient-to-br from-green-500 to-emerald-600 rounded-2xl shadow-lg shadow-green-500/30">
+          <svg class="lucide lucide-sparkles w-8 h-8 text-white" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+           <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z">
+           </path>
+           <path d="M20 3v4">
+           </path>
+           <path d="M22 5h-4">
+           </path>
+           <path d="M4 17v2">
+           </path>
+           <path d="M5 18H3">
+           </path>
+          </svg>
+         </div>
+        </div>
+        <h1 class="text-4xl md:text-5xl font-bold bg-gradient-to-r from-green-600 via-emerald-500 to-orange-500 bg-clip-text text-transparent mb-3">
+         FrutIA
+        </h1>
+        <p class="text-gray-600 text-lg max-w-md mx-auto">
+         Reconhecimento inteligente de frutas, legumes e vegetais
+        </p>
+       </div>
+       <div class="grid md:grid-cols-2 gap-6" style="opacity: 1; transform: none;">
+        <div tabindex="0">
+         <div class="rounded-xl text-card-foreground p-8 cursor-pointer border-2 border-transparent hover:border-green-300 transition-all duration-300 bg-white/80 backdrop-blur-sm shadow-xl hover:shadow-2xl group">
+          <div class="flex flex-col items-center text-center gap-4">
+           <div class="p-5 bg-gradient-to-br from-green-500 to-emerald-600 rounded-3xl shadow-lg group-hover:shadow-green-500/40 transition-shadow">
+            <svg class="lucide lucide-camera w-12 h-12 text-white" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+             <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z">
+             </path>
+             <circle cx="12" cy="13" r="3">
+             </circle>
+            </svg>
+           </div>
+           <h2 class="text-2xl font-bold text-gray-800">
+            Câmera ao Vivo
+           </h2>
+           <p class="text-gray-500">
+            Use sua câmera para capturar e identificar em tempo real
+           </p>
+          </div>
+         </div>
+        </div>
+        <div tabindex="0">
+         <div class="rounded-xl text-card-foreground p-8 cursor-pointer border-2 border-transparent hover:border-orange-300 transition-all duration-300 bg-white/80 backdrop-blur-sm shadow-xl hover:shadow-2xl group">
+          <div class="flex flex-col items-center text-center gap-4">
+           <div class="p-5 bg-gradient-to-br from-orange-500 to-red-500 rounded-3xl shadow-lg group-hover:shadow-orange-500/40 transition-shadow">
+            <svg class="lucide lucide-upload w-12 h-12 text-white" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+             <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4">
+             </path>
+             <polyline points="17 8 12 3 7 8">
+             </polyline>
+             <line x1="12" x2="12" y1="3" y2="15">
+             </line>
+            </svg>
+           </div>
+           <h2 class="text-2xl font-bold text-gray-800">
+            Upload de Imagem
+           </h2>
+           <p class="text-gray-500">
+            Envie uma foto da sua galeria para análise
+           </p>
+          </div>
+         </div>
+        </div>
+       </div>
+       <div class="mt-16 text-center" style="opacity: 1;">
+        <p class="text-sm text-gray-400">
+         Powered by AI • Reconhece mais de 500 tipos de frutas, legumes e vegetais
+        </p>
+       </div>
+      </div>
+     </div>
+    </main>
+   </div>
+   <div class="fixed top-0 z-[100] flex max-h-screen w-full flex-col-reverse p-4 sm:bottom-0 sm:right-0 sm:top-auto sm:flex-col md:max-w-[420px]">
+    <div class="fixed top-0 z-[100] flex max-h-screen w-full flex-col-reverse p-4 sm:bottom-0 sm:right-0 sm:top-auto sm:flex-col md:max-w-[420px]">
+    </div>
+   </div>
+  </div>
+  <div dir="ltr" id="base44-edit-badge" style='position: fixed; z-index: 999999; bottom: 16px; right: 16px; display: flex; align-items: center; gap: 8px; background-color: rgb(0, 0, 0); color: rgb(255, 255, 255); padding: 8px 12px; border-radius: 6px; box-shadow: rgba(0, 0, 0, 0.1) 0px 10px 15px -3px, rgba(0, 0, 0, 0.05) 0px 4px 6px -2px; cursor: pointer; transition: box-shadow 0.2s; border: 1px solid rgb(38, 38, 38); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; font-size: 14px;'>
+   <img alt="base44" src="images/logo_v3.d98750a7c406dd97e5db.png" style="width: 20px; height: 20px;"/>
+   <span style="white-space: nowrap; font-size: 12px;">
+    <span id="badge-content">
+     <div style="display: flex; align-items: center; gap: 6px; justify-content: center; font-size: 14px;">
+      <span>
+       Edit with
+      </span>
+      <span style="margin-bottom: 2px;">
+       <img alt="Base44" height="18" src="data:image/png;base64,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" width="56"/>
+      </span>
+     </div>
+    </span>
+   </span>
+   <button aria-label="Close badge" id="badge-close" style="
+          padding: 2px;
+          margin-left: 2px;
+          border-radius: 9999px;
+          background: transparent;
+          border: none;
+          cursor: pointer;
+          transition: background-color 0.2s;
+          color: white;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+        ">
+    <svg fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg">
+     <line x1="18" x2="6" y1="6" y2="18">
+     </line>
+     <line x1="6" x2="18" y1="6" y2="18">
+     </line>
+    </svg>
+   </button>
+  </div>
+ </body>
+</html>
